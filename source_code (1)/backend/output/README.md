@@ -1,0 +1,1 @@
+This folder contains the built output assets for the worker "accounting-backend" generated at 2025-10-22T16:17:41.220Z.
